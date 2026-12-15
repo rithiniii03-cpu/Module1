@@ -13,7 +13,8 @@ men_stepped_on_the_moon=int(input())
 print(men_stepped_on_the_moon)
 
 ## Output
-<img width="347" height="207" alt="image" src="https://github.com/user-attachments/assets/c4448c9e-5736-4825-be69-68239ce6509f" />
+<img width="1911" height="522" alt="image" src="https://github.com/user-attachments/assets/12e6fe37-70ba-400e-afce-4dd98aa70d65" />
+
 
 
 ## Result
