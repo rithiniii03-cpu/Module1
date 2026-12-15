@@ -20,7 +20,7 @@ print(float(x.real))
 print(float(x.imag))
 
 ## Output
-<img width="462" height="306" alt="image" src="https://github.com/user-attachments/assets/fce82724-ac47-432a-ad5c-5edce18948a6" />
+<img width="1902" height="415" alt="image" src="https://github.com/user-attachments/assets/7295d341-b6ff-457f-8a6a-dd302a2a1f96" />
 
 
 ## Result
