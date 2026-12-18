@@ -9,11 +9,12 @@ To write a Python program that prints the characters `'T'` and `'a'` using chara
 
 
 ## 🧾 Program
-
+```
 x='T'
 y='a'
 print(x)
 print(y)
+```
 
 ## Output
 <img width="1907" height="397" alt="image" src="https://github.com/user-attachments/assets/43c19108-313a-471d-a2f8-ad8306a85e83" />
